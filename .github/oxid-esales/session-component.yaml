@@ -13,8 +13,8 @@ install:
           "oxid-esales/apex-theme": "{{ .Data.install.composer.dev_ref }}",
           "oxid-esales/oxideshop-ce": "{{ .Data.install.composer.dev_ref }}",
           "oxid-esales/twig-admin-theme": "{{ .Data.install.composer.dev_ref }}",
-          "oxid-esales/session-authentication-component": "{{ .Data.install.composer.ref_name }}",
-          "oxid-esales/twig-component": "{{ .Data.install.composer.dev_ref }}"
+          "oxid-esales/twig-component": "{{ .Data.install.composer.dev_ref }}",
+          "oxid-esales/session-authentication-component": "{{ .Data.install.composer.ref_name }}"
         },
         "require-dev":{
           "oxid-esales/developer-tools": "{{ .Data.install.composer.dev_ref }}",
