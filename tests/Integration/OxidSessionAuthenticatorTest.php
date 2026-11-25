@@ -245,7 +245,6 @@ final class OxidSessionAuthenticatorTest extends TestCase
         ]);
         $body = curl_exec($ch);
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
 
         return ['status' => $status, 'body' => $body];
     }
