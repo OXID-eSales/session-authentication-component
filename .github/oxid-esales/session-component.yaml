@@ -18,7 +18,7 @@ install:
         },
         "require-dev":{
           "oxid-esales/developer-tools": "{{ .Data.install.composer.dev_ref }}",
-          "phpunit/phpunit": "^12.5"
+          "phpunit/phpunit": "^13.4"
         },
         "autoload-dev":{
           "psr-4":{
